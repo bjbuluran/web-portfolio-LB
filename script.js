@@ -28,3 +28,11 @@ const menu = document.querySelector("#menu");
 links.forEach((link) => link.addEventListener("click", () => {
   if (menu.classList.contains("show")) bootstrap.Collapse.getOrCreateInstance(menu).hide();
 }));
+
+// 4. Show a clear return-to-top control after scrolling past the hero
+const backToTop = document.querySelector(".back-to-top");
+if (backToTop) {
+  window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("visible", window.scrollY > 600);
+  }, { passive: true });
+}
