@@ -4,52 +4,58 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 // 1. Light up the order steps one by one
 const flow = document.querySelector(".flow");
 if (flow && !reduceMotion) {
-  flow.classList.add("animate");
-  flow.querySelectorAll("li").forEach((step, index) => {
-    setTimeout(() => step.classList.add("done"), 500 + index * 700);
-  });
+    flow.classList.add("animate");
+    flow.querySelectorAll("li").forEach((step, index) => {
+        setTimeout(() => step.classList.add("done"), 500 + index * 700);
+    });
 }
 
 // 2. Underline the menu link for the section on screen
 const links = document.querySelectorAll(".nav-link");
 const observer = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (!entry.isIntersecting) return;
-    links.forEach((link) => {
-      const active = link.getAttribute("href") === "#" + entry.target.id;
-      link.classList.toggle("current", active);
+    entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        links.forEach((link) => {
+            const active = link.getAttribute("href") === "#" + entry.target.id;
+            link.classList.toggle("current", active);
+        });
     });
-  });
-}, { rootMargin: "-40% 0px -55% 0px" });
+}, {
+    rootMargin: "-40% 0px -55% 0px"
+});
 document.querySelectorAll("main section").forEach((section) => observer.observe(section));
 
 // 3. Close the mobile menu after a link is tapped
 const menu = document.querySelector("#menu");
 links.forEach((link) => link.addEventListener("click", () => {
-  if (menu.classList.contains("show")) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+    if (menu.classList.contains("show")) bootstrap.Collapse.getOrCreateInstance(menu).hide();
 }));
 
 // 4. Show a clear return-to-top control after scrolling past the hero
 const backToTop = document.querySelector(".back-to-top");
 if (backToTop) {
-  window.addEventListener("scroll", () => {
-    backToTop.classList.toggle("visible", window.scrollY > 600);
-  }, { passive: true });
+    window.addEventListener("scroll", () => {
+        backToTop.classList.toggle("visible", window.scrollY > 600);
+    }, {
+        passive: true
+    });
 }
 
 // 5. Reveal cards as they enter the viewport
 const revealTargets = document.querySelectorAll(".service-card, .project-card, .tool-card, .experience-item");
 if (!reduceMotion && "IntersectionObserver" in window) {
-  const revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("reveal");
-      entry.target.classList.add("visible");
-      revealObserver.unobserve(entry.target);
+    const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("reveal");
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+        });
+    }, {
+        threshold: 0.15
     });
-  }, { threshold: 0.15 });
-  revealTargets.forEach((target) => {
-    target.classList.add("reveal");
-    revealObserver.observe(target);
-  });
+    revealTargets.forEach((target) => {
+        target.classList.add("reveal");
+        revealObserver.observe(target);
+    });
 }
