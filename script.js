@@ -36,3 +36,20 @@ if (backToTop) {
     backToTop.classList.toggle("visible", window.scrollY > 600);
   }, { passive: true });
 }
+
+// 5. Reveal cards as they enter the viewport
+const revealTargets = document.querySelectorAll(".service-card, .project-card, .tool-card, .experience-item");
+if (!reduceMotion && "IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("reveal");
+      entry.target.classList.add("visible");
+      revealObserver.unobserve(entry.target);
+    });
+  }, { threshold: 0.15 });
+  revealTargets.forEach((target) => {
+    target.classList.add("reveal");
+    revealObserver.observe(target);
+  });
+}
