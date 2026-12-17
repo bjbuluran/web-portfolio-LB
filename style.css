@@ -97,6 +97,11 @@ h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
 .contact .eyebrow { color: var(--accent); }
 .contact-details { display: flex; flex-wrap: wrap; gap: 1.5rem; border-top: 1px solid #314a70; margin-top: 2.5rem; padding-top: 1.5rem; }
 .contact-details a { color: #fff; }
+.contact-link { display: inline-flex; align-items: center; gap: .75rem; min-height: 48px; text-decoration: none; transition: transform .2s, color .2s; }
+.contact-link:hover, .contact-link:focus { color: var(--accent); transform: translateY(-2px); }
+.contact-link img { width: 32px; height: 32px; }
+.contact-link span { line-height: 1.25; }
+.contact-link small { display: block; color: #aebbd0; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
 .back-to-top { position: fixed; right: 1rem; bottom: 1rem; z-index: 1000; display: grid; width: 44px; height: 44px; place-items: center; background: var(--accent); color: var(--navy); border-radius: 50%; font-size: 1.35rem; font-weight: 700; text-decoration: none; box-shadow: 0 8px 22px rgba(11,31,58,.28); opacity: 0; pointer-events: none; transform: translateY(10px); transition: opacity .2s, transform .2s; }
 .back-to-top.visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
 .back-to-top:hover, .back-to-top:focus { color: var(--navy); }
