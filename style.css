@@ -85,6 +85,12 @@ h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
 .credentials dl div:first-child { border-top: 0; }
 .credentials dt { color: #fff; font-weight: 700; }
 .credentials dd { margin-top: .25rem; font-size: .9rem; }
+.experience-list { border-top: 1px solid var(--line); margin-top: 1.5rem; }
+.experience-item { display: grid; grid-template-columns: 180px 1fr; gap: 2rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+.experience-period { color: #a66e00; font-size: .85rem; font-weight: 700; text-transform: uppercase; }
+.experience-role h3 { color: var(--heading); font-size: 1.2rem; margin: 0; }
+.experience-company { color: var(--heading); font-weight: 700; margin: .15rem 0 .6rem; }
+.experience-role p:last-child { margin: 0; }
 .contact { background: var(--navy); color: #cfd9e8; }
 .contact h2 { color: #fff; }
 .contact .eyebrow { color: var(--accent); }
@@ -106,6 +112,7 @@ h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
   .stats div { display: flex; align-items: baseline; gap: .5rem; }
   .skill-grid { grid-template-columns: 1fr; }
   .profile-photo { max-width: 210px; }
+  .experience-item { grid-template-columns: 1fr; gap: .35rem; }
   .contact .text-lg-end { text-align: left !important; }
   .contact-details { flex-direction: column; gap: .75rem; }
 }
