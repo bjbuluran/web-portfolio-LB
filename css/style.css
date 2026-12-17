@@ -14,27 +14,6 @@
     --shadow: 0 18px 45px rgba(16, 24, 40, .10);
 }
 
-body[data-theme="steel"] {
-    --navy: #17324d;
-    --navy-deep: #071827;
-    --navy-soft: #20496c;
-    --accent: #65a7c8;
-    --accent-light: #9dc9df;
-    --gray: #dde7ed;
-    --heading: #10283d;
-    --line: #cad8e1;
-}
-
-body[data-theme="forest"] {
-    --navy: #1d332d;
-    --navy-deep: #101e1a;
-    --navy-soft: #315246;
-    --accent: #b89a62;
-    --accent-light: #dac59e;
-    --gray: #e4e9e5;
-    --heading: #1a2a25;
-    --line: #ccd5cf;
-}
 
 * {
     box-sizing: border-box;
@@ -128,9 +107,15 @@ h2 {
     height: 38px;
     place-items: center;
     border: 1px solid rgba(216, 167, 47, .65);
-    color: var(--accent-light);
-    font-size: .82rem;
-    letter-spacing: .08em;
+    overflow: hidden;
+    background: var(--navy-deep);
+}
+
+.brand-mark img {
+    width: 38px;
+    height: 38px;
+    object-fit: cover;
+    object-position: center 18%;
 }
 
 .menu-button {

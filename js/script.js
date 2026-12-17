@@ -71,28 +71,3 @@ if (progress) {
     window.addEventListener("scroll", updateProgress, { passive: true });
     updateProgress();
 }
-
-// 7. Preview alternate portfolio palettes
-const themeButtons = document.querySelectorAll(".theme-option");
-const savedTheme = localStorage.getItem("portfolio-theme");
-if (savedTheme) {
-    document.body.dataset.theme = savedTheme;
-    themeButtons.forEach((button) => {
-        const active = button.dataset.theme === savedTheme;
-        button.classList.toggle("is-active", active);
-        button.setAttribute("aria-pressed", String(active));
-    });
-}
-
-themeButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-        const theme = button.dataset.theme;
-        document.body.dataset.theme = theme;
-        localStorage.setItem("portfolio-theme", theme);
-        themeButtons.forEach((option) => {
-            const active = option === button;
-            option.classList.toggle("is-active", active);
-            option.setAttribute("aria-pressed", String(active));
-        });
-    });
-});
