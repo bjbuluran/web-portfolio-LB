@@ -77,7 +77,7 @@ h2 {
 }
 
 .site-header {
-    background: rgba(9, 16, 29, .96);
+    background: rgba(24, 35, 30, .96);
     border-bottom: 1px solid rgba(255, 255, 255, .08);
     backdrop-filter: blur(14px);
 }
@@ -131,7 +131,7 @@ h2 {
     display: inline-flex;
     min-height: 44px;
     align-items: center;
-    color: #cbd4df;
+    color: #d8ddd4;
     border-radius: 3px;
     font-size: .9rem;
     font-weight: 700;
@@ -157,7 +157,7 @@ h2 {
     background:
         radial-gradient(circle at 82% 18%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 22rem),
         linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 62%, var(--navy-soft) 100%);
-    color: #d0d7e2;
+    color: #d8ddd4;
     padding: 6.5rem 0 5.5rem;
 }
 
@@ -196,7 +196,7 @@ h2 {
     align-items: center;
     gap: .6rem;
     margin-bottom: 1.35rem;
-    color: #bfc8d5;
+    color: #cad1c5;
     font-size: .78rem;
     font-weight: 700;
     letter-spacing: .13em;
@@ -219,7 +219,7 @@ h2 {
 .hero .lead {
     max-width: 650px;
     margin: 1.6rem 0 1.8rem;
-    color: #bdc7d5;
+    color: #ccd4c7;
     font-size: clamp(1.05rem, 2vw, 1.28rem);
 }
 
@@ -283,7 +283,7 @@ h2 {
 }
 
 .hero-proof span {
-    color: #98a5b6;
+    color: #b1b8a9;
     font-size: .78rem;
 }
 
@@ -291,7 +291,7 @@ h2 {
 .flow {
     border: 1px solid rgba(255, 255, 255, .11);
     border-radius: 5px;
-    background: rgba(24, 35, 53, .92);
+    background: rgba(52, 66, 55, .96);
     box-shadow: 0 28px 60px rgba(0, 0, 0, .22);
     overflow: hidden;
 }
@@ -300,7 +300,7 @@ h2 {
     margin: 0;
     padding: 1.15rem 1.5rem;
     border-bottom: 1px solid rgba(255, 255, 255, .08);
-    background: rgba(7, 14, 26, .55);
+    background: rgba(24, 35, 30, .72);
     color: var(--white);
     font-size: 1.05rem;
     letter-spacing: 0;
@@ -332,7 +332,7 @@ h2 {
     height: 18px;
     border: 2px solid var(--accent);
     border-radius: 3px;
-    background: #182335;
+    background: #344237;
 }
 
 .flow li::after {
@@ -358,7 +358,7 @@ h2 {
 }
 
 .flow span {
-    color: #9faabd;
+    color: #bcc5b5;
     font-size: .88rem;
 }
 
@@ -408,20 +408,6 @@ h2 {
     filter: saturate(.82) contrast(1.04);
 }
 
-.photo-status {
-    position: relative;
-    display: block;
-    width: calc(100% + 14px);
-    margin: 0 -7px -7px;
-    text-align: center;
-    background: var(--navy);
-    color: var(--accent-light);
-    padding: .45rem .7rem;
-    font-size: .72rem;
-    font-weight: 700;
-    letter-spacing: .06em;
-    text-transform: uppercase;
-}
 
 .stats {
     display: grid;
@@ -465,7 +451,7 @@ h2 {
 .project-card:hover,
 .tool-card:hover {
     transform: translateY(-7px);
-    border-color: #b8c1cd;
+    border-color: #adb5a3;
     box-shadow: var(--shadow);
 }
 
@@ -593,7 +579,7 @@ h2 {
 .credentials {
     border-radius: 5px;
     background: var(--navy);
-    color: #ccd5e2;
+    color: #d1d6c9;
     padding: 1.6rem;
 }
 
@@ -624,7 +610,7 @@ h2 {
 
 .credentials dd {
     margin-top: .25rem;
-    color: #b2bdcd;
+    color: #bbc3b3;
     font-size: .88rem;
 }
 
@@ -674,7 +660,7 @@ h2 {
     background:
         linear-gradient(135deg, rgba(198, 173, 120, .08), transparent 35%),
         var(--navy-deep);
-    color: #cbd4df;
+    color: #d8ddd4;
 }
 
 .contact h2,
@@ -727,7 +713,7 @@ h2 {
 
 .contact-link small {
     display: block;
-    color: #94a2b5;
+    color: #adb7a3;
     font-size: .68rem;
     letter-spacing: .1em;
     text-transform: uppercase;
@@ -736,7 +722,7 @@ h2 {
 .site-footer {
     border-top: 1px solid rgba(255, 255, 255, .08);
     background: #101812;
-    color: #97a3b4;
+    color: #aeb6a5;
     padding: 1.35rem 0;
 }
 
