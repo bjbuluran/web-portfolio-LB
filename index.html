@@ -11,12 +11,13 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header sticky-top">
     <nav class="navbar navbar-expand-lg" aria-label="Main">
       <div class="container">
-        <a class="navbar-brand" href="#home">LB Jaymark Buluran</a>
+        <a class="navbar-brand" href="#home"><span class="brand-mark">LB</span><span>Jaymark Buluran</span></a>
         <button class="navbar-toggler menu-button" type="button" data-bs-toggle="collapse"
                 data-bs-target="#menu" aria-controls="menu" aria-expanded="false"
                 aria-label="Open navigation menu">
@@ -48,8 +49,15 @@
             <p class="hero-eyebrow"><span></span> Available for operations support</p>
             <h1>Operations &amp; Logistics Virtual Assistant</h1>
             <p class="lead">I help businesses keep inventory, orders and delivery records accurate, using more than five years of warehouse and SAP logistics experience.</p>
-            <a class="button" href="mailto:buluranbj@gmail.com">Email me</a>
-            <a class="button button-outline" href="#projects">View projects</a>
+            <div class="hero-actions">
+              <a class="button" href="mailto:buluranbj@gmail.com">Email me</a>
+              <a class="button button-outline" href="#projects">View highlights</a>
+            </div>
+            <div class="hero-proof" aria-label="Professional highlights">
+              <div><strong>5+</strong><span>Years in logistics</span></div>
+              <div><strong>SAP</strong><span>Order &amp; inventory</span></div>
+              <div><strong>80%</strong><span>Accuracy improved</span></div>
+            </div>
           </div>
 
           <div class="col-lg-5 offset-lg-1">
@@ -73,6 +81,7 @@
           <div class="col-md-4 col-lg-3">
             <div class="profile-photo">
               <img src="assets/images/lb-jaymark-buluran.jpg" alt="LB Jaymark S. Buluran" width="400" height="400">
+              <span class="photo-status">Operations professional</span>
             </div>
           </div>
           <div class="col-md-8 col-lg-9">
@@ -98,6 +107,7 @@
           <article class="col-md-6 col-lg-4">
             <div class="service-card">
               <span class="service-number">01</span>
+              <span class="card-icon" aria-hidden="true">IN</span>
               <h3>Inventory Management</h3>
               <p>Stock tracking, cycle counts, variance checks, low-stock monitoring, and accurate receiving and issuing records.</p>
             </div>
@@ -105,6 +115,7 @@
           <article class="col-md-6 col-lg-4">
             <div class="service-card">
               <span class="service-number">02</span>
+              <span class="card-icon" aria-hidden="true">SAP</span>
               <h3>SAP Operations</h3>
               <p>Purchase order to sales order processing, delivery receipt encoding, transaction reports, and stock movement validation.</p>
             </div>
@@ -112,6 +123,7 @@
           <article class="col-md-6 col-lg-4">
             <div class="service-card">
               <span class="service-number">03</span>
+              <span class="card-icon" aria-hidden="true">LG</span>
               <h3>Logistics Coordination</h3>
               <p>Inbound and outbound scheduling, route coordination, truck weight checks, delivery follow-up, and document control.</p>
             </div>
@@ -131,6 +143,7 @@
               <h3>Excel-based inventory control</h3>
               <p>Designed an Excel system for a fast-paced offshore operation with standardized entry, routine validation, and incoming/outgoing tracking.</p>
               <div class="result"><strong>80%</strong><span>Improved inventory accuracy</span></div>
+              <div class="project-tags"><span>Excel</span><span>Inventory</span></div>
             </div>
           </article>
           <article class="col-md-6 col-lg-4">
@@ -139,6 +152,7 @@
               <h3>Daily logistics transactions</h3>
               <p>Managed purchase orders, sales orders, delivery receipts, inventory movements, and essential transaction reports.</p>
               <div class="result"><strong>SAP B1</strong><span>End-to-end order processing</span></div>
+              <div class="project-tags"><span>SAP B1</span><span>Reporting</span></div>
             </div>
           </article>
           <article class="col-md-6 col-lg-4">
@@ -147,6 +161,7 @@
               <h3>Material receiving and accountability</h3>
               <p>Verified incoming materials, coordinated with site teams, maintained stock records, and prepared receiving and issuance reports.</p>
               <div class="result"><strong>Multiple</strong><span>Teams and stakeholders coordinated</span></div>
+              <div class="project-tags"><span>Receiving</span><span>Coordination</span></div>
             </div>
           </article>
         </div>
@@ -256,7 +271,7 @@
           </div>
         </div>
         <div class="contact-details">
-          <a class="contact-link" href="mailto:buluranbj@gmail.com">
+          <a class="contact-link" href="mailto:buluranbj@gmail.com" id="email-link">
             <img src="https://img.icons8.com/color/48/gmail-new.png" alt="" width="32" height="32" loading="lazy">
             <span><small>Email</small>buluranbj@gmail.com</span>
           </a>

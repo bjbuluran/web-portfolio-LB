@@ -59,3 +59,15 @@ if (!reduceMotion && "IntersectionObserver" in window) {
         revealObserver.observe(target);
     });
 }
+
+// 6. Show reading progress as the visitor moves through the page
+const progress = document.querySelector(".scroll-progress");
+if (progress) {
+    const updateProgress = () => {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const percent = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+        progress.style.width = `${Math.min(percent, 100)}%`;
+    };
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    updateProgress();
+}
